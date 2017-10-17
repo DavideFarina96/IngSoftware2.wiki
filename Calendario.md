@@ -2,4 +2,4 @@ Questa pagina, attraverso le API di Google Calendar, permette di visualizzare, c
 
 L'utente inoltre può gestire il calendario dalla pagina del bot, anche attraverso comandi vocali.
 
-![](https://imgur.com/3a9LZ6K)
+![](https://i.imgur.com/3a9LZ6K.png)

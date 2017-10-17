@@ -4,4 +4,4 @@ Per ottenere i dati da visualizzare, utilizziamo delle [API](https://github.com/
 
 E' inoltre possibile fare delle richieste direttamente al bot della nostra applicazione, attraverso un'API che mettiamo a disposizione.
 
-![](https://i.imgur.com/rP2oDaU.png)
+![](https://i.imgur.com/TIZS8mF.png)

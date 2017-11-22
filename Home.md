@@ -9,9 +9,9 @@ Per ottenere i dati da visualizzare, utilizziamo delle [API](https://github.com/
 E' inoltre possibile fare delle richieste direttamente al bot della nostra applicazione, attraverso un'API che mettiamo a disposizione.
 
 Ruoli:
-- Davide Farina: creazione del bot 
+- Davide Farina: creazione del bot e API verso l'esterno
 - Francesco Bruschetti: creazione server e pagina google calendar
-- Gianluca Pasqua: creazione pagina google maps
+- Gianluca Pasqua: creazione pagina google maps e applicazione mobile
 - Caterina Battisti e Michela Comperini: creazione pagina orari e aule
 
 ![](https://i.imgur.com/TIZS8mF.png)

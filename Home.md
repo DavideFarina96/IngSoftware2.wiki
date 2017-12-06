@@ -12,6 +12,6 @@ Ruoli:
 - Davide Farina: creazione del bot e API verso l'esterno
 - Francesco Bruschetti: creazione server e pagina google calendar
 - Gianluca Pasqua: creazione pagina google maps e applicazione mobile
-- Caterina Battisti e Michela Comperini: creazione pagina orari e aule
+- Caterina Battisti: creazione pagina orari e aule
 
 ![](https://i.imgur.com/TIZS8mF.png)

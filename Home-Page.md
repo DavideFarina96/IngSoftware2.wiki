@@ -4,4 +4,6 @@ L'applicazione DISIer facilita la vita degli studenti dell'Università degli Stu
 * [Il tuo calendario](https://github.com/pilotapazzo/IngSoftware2/wiki/Calendario)
 * [I tuoi preferiti](https://github.com/pilotapazzo/IngSoftware2/wiki/Preferiti)
 
+In fondo alla pagina è anche possibile fare delle richieste al bot, per ottenere risposte ancora piu velocemente!
+
 ![](https://i.imgur.com/SBzlJ7r.png)

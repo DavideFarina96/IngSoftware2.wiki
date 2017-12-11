@@ -12,7 +12,7 @@ Caterina Battisti, 180849
 Fatto
 
 ### Branching strategy agreed
-Useremo un branch master locale per mantenere un approccio semplice e intuitivo.
+Abbiamo deciso di usare unicamente il branch master per mantenere un approccio semplice e intuitivo.
 
 ### Stories defined and mapped to 2 releases
 Abbiamo creato 2 release a cui abbiamo assegnato le feature principali da sviluppare. Durante lo sviluppo potremo aggiungerne altre (o dividerle in piu stories), oltre ad aggiungere eventuali issues legati ad eventuali bug.

@@ -8,4 +8,5 @@ Abbiamo fatto le seguenti funzioni di test:
 - GetDate
 - HandleDirections
 - CreateBotResponse
+
 Queste funzioni si possono trovare nella cartella "is2-progetto/tests". Avremmo voluto creare test per altre funzioni, ma per motivi di tempo abbiamo preferito concentrarci su queste.

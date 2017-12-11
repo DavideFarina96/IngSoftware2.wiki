@@ -1,7 +1,7 @@
 # Bugs
 I bug di cui siamo a conoscenza sono:
 - Google login button non va su safari (solo su iphone)
-- Nella pagina Aule libere, l'aula A07 non mostra alcun orario
+- Nella pagina Aule Libere, l'aula A07 non mostra alcun orario (problema legato ai dati)
 
 # Testing
 Abbiamo implementato le seguenti funzioni di test:

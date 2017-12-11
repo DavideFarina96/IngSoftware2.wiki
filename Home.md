@@ -6,7 +6,7 @@ Per [coordinarci](https://github.com/pilotapazzo/IngSoftware2/wiki/Organizzazion
 
 Per ottenere i dati da visualizzare, utilizziamo delle [API](https://github.com/pilotapazzo/IngSoftware2/wiki/API).
 
-E' inoltre possibile fare delle richieste direttamente al bot della nostra applicazione, attraverso un'API che mettiamo a disposizione.
+E' inoltre possibile utilizzare delle [API](https://github.com/pilotapazzo/IngSoftware2/wiki/API). per fare delle richieste alla nostra applicazione.
 
 Ruoli:
 - Davide Farina: creazione del bot e API verso l'esterno
